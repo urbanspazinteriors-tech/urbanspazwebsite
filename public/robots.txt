@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.urbanspaz.com/sitemap.xml
+
+# Google AdsBot, Googlebot-Image
+User-agent: AdsBot-Google
+User-agent: Googlebot-Image
+Allow: /
+
+# Bingbot
+User-agent: Bingbot
+Allow: /
