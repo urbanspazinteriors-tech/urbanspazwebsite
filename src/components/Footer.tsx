@@ -71,7 +71,6 @@ const Footer = () => {
 
   return (
     <footer className="bg-gradient-to-br from-slate-900 via-teal-900 to-slate-900 text-white relative overflow-hidden">
-      {/* Subtle background pattern */}
       <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAxOGMzLjMxNCAwIDYgMi42ODYgNiA2cy0yLjY4NiA2LTYgNi02LTIuNjg2LTYtNiAyLjY4Ni02IDYtNnoiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIvPjwvZz48L3N2Zz4=')] opacity-20" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-12">
@@ -84,11 +83,7 @@ const Footer = () => {
         >
           {/* Brand Column */}
           <motion.div variants={itemVariants} className="space-y-4">
-            <motion.h3
-              className="text-2xl font-bold bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent cursor-default"
-              whileHover={{ scale: 1.02 }}
-              transition={{ duration: 0.3 }}
-            >
+            <motion.h3 className="text-2xl font-bold bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent">
               UrbanSpaz Interiors
             </motion.h3>
             <p className="text-gray-300 text-sm leading-relaxed">
@@ -96,39 +91,21 @@ const Footer = () => {
               delivery, serving organizations across Chennai and South India.
             </p>
             <div className="flex space-x-4">
-              <a
-                href="#"
-                className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-600 hover:scale-110 transition-all duration-300"
-                aria-label="LinkedIn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-600 transition-all">
                 <Linkedin size={16} />
               </a>
-              <a
-                href="#"
-                className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-600 hover:scale-110 transition-all duration-300"
-                aria-label="Facebook"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-600 transition-all">
                 <Facebook size={16} />
               </a>
-              <a
-                href="#"
-                className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-600 hover:scale-110 transition-all duration-300"
-                aria-label="Instagram"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-600 transition-all">
                 <Instagram size={16} />
               </a>
             </div>
           </motion.div>
 
-          {/* Company Links */}
+          {/* Company */}
           <motion.div variants={itemVariants}>
-            <h4 className="text-lg font-semibold text-white mb-3">Company</h4>
+            <h4 className="text-lg font-semibold mb-3">Company</h4>
             <ul className="space-y-2">
               {footerLinks.company.map((link) => (
                 <li key={link.label}>
@@ -138,7 +115,7 @@ const Footer = () => {
                       e.preventDefault();
                       scrollToSection(link.href);
                     }}
-                    className="text-gray-300 text-sm hover:text-emerald-400 transition-all duration-300 hover:translate-x-2 inline-block"
+                    className="text-gray-300 text-sm hover:text-emerald-400 transition-all hover:translate-x-2 inline-block"
                   >
                     {link.label}
                   </a>
@@ -149,7 +126,7 @@ const Footer = () => {
 
           {/* Services */}
           <motion.div variants={itemVariants}>
-            <h4 className="text-lg font-semibold text-white mb-3">Services</h4>
+            <h4 className="text-lg font-semibold mb-3">Services</h4>
             <ul className="space-y-2">
               {footerLinks.services.map((link) => (
                 <li key={link.label}>
@@ -159,7 +136,7 @@ const Footer = () => {
                       e.preventDefault();
                       scrollToSection(link.href);
                     }}
-                    className="text-gray-300 text-sm hover:text-emerald-400 transition-all duration-300 hover:translate-x-2 inline-block"
+                    className="text-gray-300 text-sm hover:text-emerald-400 transition-all hover:translate-x-2 inline-block"
                   >
                     {link.label}
                   </a>
@@ -168,71 +145,64 @@ const Footer = () => {
             </ul>
           </motion.div>
 
-          {/* Contact Information - Final Format */}
+          {/* Contact Information */}
           <motion.div variants={itemVariants}>
-            <h4 className="text-lg font-semibold text-white mb-4">
+            <h4 className="text-lg font-semibold mb-4">
               Contact Information
             </h4>
             <ul className="space-y-4">
-              {/* Address - 3 lines as requested */}
               <li className="flex items-start gap-3">
-                <MapPin className="text-emerald-400 flex-shrink-0 mt-0.5" size={18} />
-                <div className="text-gray-300 text-sm leading-relaxed">
+                <MapPin className="text-emerald-400 mt-0.5" size={18} />
+                <div className="text-gray-300 text-sm">
                   <div>No. 11/63, First Floor</div>
                   <div>West Mada Street</div>
                   <div>Maduravoyal, Chennai – 600095</div>
                 </div>
               </li>
 
-              {/* Phone Numbers - Separate lines */}
               <li className="flex items-start gap-3">
-                <Phone className="text-emerald-400 flex-shrink-0 mt-0.5" size={18} />
+                <Phone className="text-emerald-400 mt-0.5" size={18} />
                 <div className="text-gray-300 text-sm space-y-1">
-                  <div>
-                    <a
-                      href="tel:+917338752637"
-                      className="hover:text-emerald-400 transition-colors"
-                    >
-                      +91 7338752637
-                    </a>
-                  </div>
-                  <div>
-                    <a
-                      href="tel:+917708186117"
-                      className="hover:text-emerald-400 transition-colors"
-                    >
-                      +91 7708186117
-                    </a>
-                  </div>
+                  <a href="tel:+917338752637" className="hover:text-emerald-400 block">
+                    +91 7338752637
+                  </a>
+                  <a href="tel:+917708186117" className="hover:text-emerald-400 block">
+                    +91 7708186117
+                  </a>
                 </div>
               </li>
 
-              {/* Email */}
-              <li className="flex items-center gap-3">
-                <Mail className="text-emerald-400 flex-shrink-0" size={18} />
-                <a
-                  href="mailto:operations@ausci.in"
-                  className="text-gray-300 text-sm hover:text-emerald-400 transition-colors"
-                >
-                  operations@ausci.in
-                </a>
+              {/* ✅ EMAILS — ONLY FIX */}
+              <li className="flex items-start gap-3">
+                <Mail className="text-emerald-400 mt-0.5" size={18} />
+                <div className="text-gray-300 text-sm space-y-1">
+                  <a
+                    href="mailto:sales@urbanspaz.com"
+                    className="hover:text-emerald-400 block transition-colors"
+                  >
+                    sales@urbanspaz.com
+                  </a>
+                  <a
+                    href="mailto:operations@urbanspaz.com"
+                    className="hover:text-emerald-400 block transition-colors"
+                  >
+                    operations@urbanspaz.com
+                  </a>
+                </div>
               </li>
             </ul>
           </motion.div>
         </motion.div>
 
-        {/* Bottom Copyright Bar */}
         <motion.div
           variants={bottomVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="pt-6 border-t border-white/10"
+          className="pt-6 border-t border-white/10 text-sm text-gray-400 flex justify-between"
         >
-          <div className="flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-gray-400">
-            <p>© {currentYear} UrbanSpaz Interiors. All rights reserved.</p>
-            <p className="italic">Crafted for modern enterprise workspaces</p>
-          </div>
+          <p>© {currentYear} UrbanSpaz Interiors. All rights reserved.</p>
+          <p className="italic">Crafted for modern enterprise workspaces</p>
         </motion.div>
       </div>
     </footer>

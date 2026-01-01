@@ -10,10 +10,9 @@ export default function Portfolio() {
   const isInView = useInView(ref, { once: true, margin: "-120px" });
   const [activeIndex, setActiveIndex] = useState(-1);
 
-  // ✅ Correct path: /images/portfolio
-  const photos = Array.from({ length: 20 }, (_, i) => ({
+  // ✅ Updated: now includes photo1.webp → photo24.webp
+  const photos = Array.from({ length: 24 }, (_, i) => ({
     src: `/images/portfolio/photo${i + 1}.webp`,
-    // SEO-optimized alt text (not visible)
     alt: `Corporate office interior project in Chennai ${i + 1}`,
   }));
 

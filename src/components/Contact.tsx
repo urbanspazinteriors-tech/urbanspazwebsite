@@ -205,7 +205,7 @@ const Contact = () => {
             <p className="text-sm text-gray-500">Mon – Sat | 9:00 AM – 6:00 PM</p>
           </motion.div>
 
-          {/* Email Card */}
+          {/* Email Card - FIXED: Separate clickable emails */}
           <motion.div
             variants={cardVariants}
             whileHover={{ y: -10, scale: 1.02 }}
@@ -215,12 +215,20 @@ const Contact = () => {
               <Mail className="text-white" size={26} />
             </div>
             <h3 className="text-xl font-bold text-gray-900 mb-5">Email</h3>
-            <a
-              href="mailto:operations@ausci.in"
-              className="text-lg font-semibold text-emerald-600 hover:text-teal-600 transition-colors block mb-4"
-            >
-              operations@ausci.in
-            </a>
+            <div className="space-y-3 mb-6">
+              <a
+                href="mailto:sales@urbanspaz.com"
+                className="block text-lg font-semibold text-emerald-600 hover:text-teal-600 transition-colors"
+              >
+                sales@urbanspaz.com
+              </a>
+              <a
+                href="mailto:operations@urbanspaz.com"
+                className="block text-lg font-semibold text-emerald-600 hover:text-teal-600 transition-colors"
+              >
+                operations@urbanspaz.com
+              </a>
+            </div>
             <p className="text-sm text-gray-500">Response within 24 business hours</p>
           </motion.div>
         </motion.div>
@@ -373,7 +381,6 @@ const Contact = () => {
                 animate={isInView ? "visible" : "hidden"}
                 className="grid md:grid-cols-3 gap-6 mt-6"
               >
-                {/* ... same dropdown fields as before ... */}
                 {[
                   {
                     label: "Type of Enquiry",
@@ -481,8 +488,8 @@ const Contact = () => {
                 </p>
                 <p className="text-sm text-gray-400">
                   Prefer email? Write to{" "}
-                  <a href="mailto:operations@ausci.in" className="font-medium text-emerald-600 hover:underline">
-                    operations@ausci.in
+                  <a href="mailto:sales@urbanspaz.com" className="font-medium text-emerald-600 hover:underline">
+                    sales@urbanspaz.com
                   </a>{" "}
                   with your project details.
                 </p>
